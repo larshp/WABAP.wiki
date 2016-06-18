@@ -1,3 +1,5 @@
+# Folder structure
+
 /objects/ = list supported object types
 
 /objects/DEVC/ZFOO

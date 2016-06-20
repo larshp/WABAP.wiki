@@ -8,6 +8,10 @@
 
 /objects/CLAS/ZCL_FOOBAR/abap/
 
+/objects/prettyprinter/
+
+/objects/syntaxcheck/
+
 /objects/search/
 
 /objects/search/CLAS/

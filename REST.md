@@ -8,9 +8,9 @@
 
 /objects/CLAS/ZCL_FOOBAR/abap/
 
-/objects/prettyprinter/
+/objects/pretty_printer/
 
-/objects/syntaxcheck/
+/objects/syntax_check/
 
 /objects/search/
 
